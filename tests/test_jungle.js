@@ -28,7 +28,40 @@ for (const [name, re] of must) {
   else { console.error('❌ 缺少: ' + name); fail = 1; }
 }
 
-// 3) 禁止外部网络依赖（离线可用）
+// 3) 实际执行吃子规则，区分己方陷阱、敌方陷阱和普通陆地。
+const assert = require('node:assert/strict');
+try {
+  const source = [
+    /  function isRiver\(r, c\) \{[\s\S]*?\n  \}/,
+    /  var TRAPS = \{[\s\S]*?\n  \};/,
+    /  function trapOwner\(r, c\) \{[\s\S]*?\n  \}/,
+    /  function canEat\(att, dr, dc, def\) \{[\s\S]*?\n  \}/,
+  ].map(pattern => {
+    const match = js.match(pattern);
+    assert.ok(match, '未找到吃子规则的依赖');
+    return match[0];
+  }).join('\n');
+  const { canEat, TRAPS } = new Function(source + '\nreturn { canEat, TRAPS };')();
+  for (const side of ['red', 'blue']) {
+    const other = side === 'red' ? 'blue' : 'red';
+    const defender = { side: other, type: 'E', rank: 8 };
+    for (const [owner, expected] of [[side, true], [other, false]]) {
+      for (const { r, c } of TRAPS[owner]) {
+        const attacker = { side, type: 'C', rank: 2, _r: r < 4 ? r + 1 : r - 1, _c: c };
+        assert.equal(canEat(attacker, r, c, defender), expected,
+          `${side} 方猫在 ${owner} 方陷阱 (${r},${c}) 吃象`);
+      }
+    }
+    const attacker = { side, type: 'C', rank: 2, _r: 3, _c: 3 };
+    assert.equal(canEat(attacker, 4, 3, defender), false, '普通陆地上猫不能吃象');
+  }
+  console.log('✅ 双方陷阱与普通陆地吃子规则');
+} catch (error) {
+  console.error('❌ 吃子规则: ' + error.message);
+  fail = 1;
+}
+
+// 4) 禁止外部网络依赖（离线可用）
 if (/(https?:)?\/\/(?!)[a-z0-9.-]+\.(com|net|org|io|cn)/i.test(js.replace(/file:\/\/\/android_asset/g,''))) {
   console.error('❌ 检测到外部网络引用'); fail = 1;
 } else console.log('✅ 无外部网络依赖');
