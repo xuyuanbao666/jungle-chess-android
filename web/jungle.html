@@ -229,7 +229,7 @@
 
     // 防守方在攻击方（side）的陷阱里 -> 任意可吃
     var trap = trapOwner(dr, dc);
-    if (trap !== null && trap !== att.side) return true;
+    if (trap === att.side) return true;
 
     // 象不吃河中的鼠
     if (att.type === "E" && def.type === "M" && defRiver) return false;
