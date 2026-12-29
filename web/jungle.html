@@ -196,7 +196,10 @@
   var board, turn, mode, over, sel, captured;
   var HUMAN = "blue"; // 人控制蓝方
 
+  var aiTimer = null;
   function reset() {
+    clearTimeout(aiTimer);
+    aiTimer = null;
     var r, c;
     board = [];
     for (r=0;r<ROWS;r++){ board.push([]); for(c=0;c<COLS;c++) board[r].push(null); }
@@ -215,11 +218,6 @@
     if (!inBoard(r,c)) return false;
     if (isRiver(r,c)) return t === "M";       // 只有鼠可进河
     return true;
-  }
-  // 一个敌方棋子在 (r,c) 是否处于己方 side 的陷阱（可被任意吃）
-  function inMyTrap(r, c, side) {
-    var o = trapOwner(r,c);
-    return o !== null && o !== side && o !== null && o !== side && (o !== side);
   }
   // 是否能从 (fr,fc) 的攻击者 吃 (tr,tc) 的防守者
   function canEat(att, dr, dc, def) {
@@ -293,7 +291,7 @@
     setStatus((turn === "blue" ? "蓝方" : "红方") + " 回合");
     if (mode === "ai" && turn === "red") {
       setStatus("红方思考中…");
-      setTimeout(aiTurn, 260);
+      aiTimer = setTimeout(aiTurn, 260);
     }
   }
 
@@ -313,7 +311,8 @@
 
   // ---------- 简单 AI（红方） ----------
   function aiTurn() {
-    if (over) return;
+    aiTimer = null;
+    if (over || mode !== "ai" || turn !== "red") return;
     var candidates = [], r, c, p, m, i, j, mv, score;
     for (r=0;r<ROWS;r++) for (c=0;c<COLS;c++){
       p = board[r][c];

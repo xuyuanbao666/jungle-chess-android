@@ -51,7 +51,9 @@ bash build.sh
 
 ## 安装
 
-把 `releases/jungle-chess.apk` 传到 Android 手机，点击安装（允许"未知来源"即可）。
+最新规则已修复陷阱归属，浏览器可直接打开 `web/jungle.html`。运行 `node tests/test_jungle.js` 检查双方的陷阱与普通陆地。
+
+[Android 构建记录](https://github.com/xuyuanbao666/jungle-chess-android/actions/workflows/release-candidate.yml) 中成功运行的 Artifacts 提供测试 APK、校验值与模拟器截图。每次测试构建使用临时证书，不能保证覆盖安装。仓库内的旧 APK 不含这次修复。
 
 ## 目录结构
 
