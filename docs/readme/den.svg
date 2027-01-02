@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 252" width="1080" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Jungle Chess · The red den</title>
+    <desc id="desc">Detail of the red side. Three gold traps cover the two squares beside the den and the square immediately below it.</desc>
+  <defs>
+    <linearGradient id="base" x2="100%" y2="0">
+    <stop stop-color="#113833"/>
+    <stop offset="1" stop-color="#214e45"/>
+    </linearGradient>
+    <clipPath id="frame">
+    <rect width="1080" height="252" rx="18"/>
+    </clipPath>
+
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="252" fill="url(#base)"/>
+    <text x="47" y="49" fill="#97cebb" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="3">JUNGLE CHESS    /    RED DEN</text>
+    <text x="46" y="112" fill="#fbf6e9" font-family="Arial,Helvetica,sans-serif" font-size="46" font-weight="700" text-anchor="start" letter-spacing="0">Defend the den</text>
+    <text x="47" y="155" fill="#cfe7df" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" text-anchor="start" letter-spacing="0">Three traps guard each entrance.</text>
+    <circle cx="57" cy="204" r="10" fill="#fdc267" stroke="none" stroke-width="1" opacity="1"/>
+    <text x="79" y="211" fill="#fbf6e9" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">Trap</text>
+    <circle cx="178" cy="204" r="10" fill="#e97d64" stroke="none" stroke-width="1" opacity="1"/>
+    <text x="200" y="211" fill="#fbf6e9" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" text-anchor="start" letter-spacing="0">Den</text>
+    <rect x="552" y="20" width="63" height="66" rx="8" fill="#3d6b59" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="583.5" cy="53" r="22" fill="#ffd8af" stroke="#ea7758" stroke-width="3" opacity="1"/>
+    <circle cx="583.5" cy="53" r="13" fill="#c24a37" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="621" y="20" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="690" y="20" width="63" height="66" rx="8" fill="#fdc267" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M702 40l20 25 19-25m-36 24h34" fill="none" stroke="#805424" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="759" y="20" width="63" height="66" rx="8" fill="#e97d64" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M771 70v-22l19-15 19 15v22h-13V55H784v15Z" fill="#fbf6e9" stroke="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="828" y="20" width="63" height="66" rx="8" fill="#fdc267" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M840 40l20 25 19-25m-36 24h34" fill="none" stroke="#805424" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="897" y="20" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="966" y="20" width="63" height="66" rx="8" fill="#3d6b59" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="997.5" cy="53" r="22" fill="#ffd8af" stroke="#ea7758" stroke-width="3" opacity="1"/>
+    <circle cx="997.5" cy="53" r="13" fill="#c24a37" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="552" y="92" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="621" y="92" width="63" height="66" rx="8" fill="#3d6b59" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="652.5" cy="125" r="22" fill="#ffd8af" stroke="#ea7758" stroke-width="3" opacity="1"/>
+    <circle cx="652.5" cy="125" r="13" fill="#c24a37" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="690" y="92" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="759" y="92" width="63" height="66" rx="8" fill="#fdc267" stroke="none" stroke-width="1" opacity="1"/>
+    <path d="M771 112l20 25 19-25m-36 24h34" fill="none" stroke="#805424" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="1"/>
+    <rect x="828" y="92" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="897" y="92" width="63" height="66" rx="8" fill="#3d6b59" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="928.5" cy="125" r="22" fill="#ffd8af" stroke="#ea7758" stroke-width="3" opacity="1"/>
+    <circle cx="928.5" cy="125" r="13" fill="#c24a37" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="966" y="92" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="552" y="164" width="63" height="66" rx="8" fill="#3d6b59" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="583.5" cy="197" r="22" fill="#ffd8af" stroke="#ea7758" stroke-width="3" opacity="1"/>
+    <circle cx="583.5" cy="197" r="13" fill="#c24a37" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="621" y="164" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="690" y="164" width="63" height="66" rx="8" fill="#3d6b59" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="721.5" cy="197" r="22" fill="#ffd8af" stroke="#ea7758" stroke-width="3" opacity="1"/>
+    <circle cx="721.5" cy="197" r="13" fill="#c24a37" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="759" y="164" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="828" y="164" width="63" height="66" rx="8" fill="#3d6b59" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="859.5" cy="197" r="22" fill="#ffd8af" stroke="#ea7758" stroke-width="3" opacity="1"/>
+    <circle cx="859.5" cy="197" r="13" fill="#c24a37" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="897" y="164" width="63" height="66" rx="8" fill="#346455" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="966" y="164" width="63" height="66" rx="8" fill="#3d6b59" stroke="none" stroke-width="1" opacity="1"/>
+    <circle cx="997.5" cy="197" r="22" fill="#ffd8af" stroke="#ea7758" stroke-width="3" opacity="1"/>
+    <circle cx="997.5" cy="197" r="13" fill="#c24a37" stroke="none" stroke-width="1" opacity="1"/>
+  </g>
+</svg>
